@@ -32,7 +32,6 @@ Links:
 Sezione generale
 
 • Organizzazione Repository:
-_> da completare assieme_
 Config configurazione database
 middleware token chaker
 model
