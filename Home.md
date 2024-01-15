@@ -17,7 +17,7 @@ Links:
 
 • ([Api docs](https://shoe-shop-is2.onrender.com/api-docs))
 
-• ([Heroku](https://shoe-shop-is2.onrender.com/login))
+• ([Render](https://shoe-shop-is2.onrender.com/login))
 
 > UTENTE COMUNE
 > > email: "a"
