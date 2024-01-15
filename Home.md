@@ -32,14 +32,21 @@ Links:
 Sezione generale
 
 • Organizzazione Repository:
+
 Config configurazione database
+
 middleware token chaker
+
 model
+
 public tutti i file lato client
 > css
 > js
+
 routes le rotte in inglese sono protette e le rotte in italiano non lo sono
+
 tests tutti i test
+
 views
 
 
