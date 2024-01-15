@@ -34,20 +34,14 @@ Sezione generale
 • Organizzazione Repository:
 _> da completare assieme_
 Config configurazione database
--
 middleware token chaker
--
 model
--
 public tutti i file lato client
--
-routes tutte le rotte protette e non
--
+> css
+> js
+routes le rotte in inglese sono protette e le rotte in italiano non lo sono
 tests tutti i test
--
 views
--
-.env
 
 
 
