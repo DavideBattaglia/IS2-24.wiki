@@ -13,8 +13,6 @@ Welcome to the IS2-24 wiki!
 
 Links:
 
-• ([Github repository](DavideBattaglia/IS2-24))
-
 • ([Api docs](https://shoe-shop-is2.onrender.com/api-docs))
 
 • ([Render](https://shoe-shop-is2.onrender.com/login))
