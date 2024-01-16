@@ -7,7 +7,7 @@ Welcome to the IS2-24 wiki!
 
 [Davide Battaglia](https://github.com/DavideBattaglia)
 
-[Marco Bertolini](https://github.com/MarcoBertolini1998)
+[Marco Bertolini](https://github.com/MarcoBertolini1998) 201543
 
 • Project idea: applicazione per visualizzare un catalogo di scarpe
 
