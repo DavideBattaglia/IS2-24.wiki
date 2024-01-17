@@ -164,6 +164,13 @@ IS2-24
 
 ## Sezione Finale
 • ** stack tecnologico utilizzato**
+> Jest per fare i test
+> MongoDB come database
+> Render per il deploy
+> Bcrypt per la codifica della password 
+> jsonwebtoken per l'autenticazione del token
 
 • **Conclusioni**
+
+> Sian soddisfatti del nostro progetto nonostante non siamo riusciti a completare tutte le user story. Questo perché come spiegato precedentemente eravamo partiti molto ottimisti e poi abbiamo compreso quanto fossimo limitati dai rispettivi lavori.
 
