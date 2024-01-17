@@ -127,7 +127,7 @@ IS2-24
 • **Goal:**
   L'obiettivo del primo sprint è creare un'applicazione web che renda possibile la visualizzazione delle scarpe presenti nel database.
 
-• **Sprint Planning:**
+• **Sprint Planning:** [Sprint Backlog](https://docs.google.com/spreadsheets/d/1R4Fi4ZvWzyJrJm5Y0_Onkxh6DAVF-Q-ndCr8gOTycqU/edit?usp=sharing)
   Sfruttare al meglio le due settimane prima di Natale per avere un'applicazione funzionante, anche se di base, da poter mostrare al professore.
 
 • **Test Cases:** [Link allo Spreadsheet dei Test Cases](https://docs.google.com/spreadsheets/d/1OdiXouOZKA4-IRrfa8CWfM8-oEA7K-OH97G4SLoKAxE/edit?usp=sharing)
@@ -148,7 +148,7 @@ IS2-24
   - Creare una pagina carrello.
   - Eseguire i test.
 
-• **Sprint Planning:**
+• **Sprint Planning:** [Sprint Backlog](https://docs.google.com/spreadsheets/d/1R4Fi4ZvWzyJrJm5Y0_Onkxh6DAVF-Q-ndCr8gOTycqU/edit?usp=sharing)
   Fondamentale sarà l'incontro con il professore per avere idee più chiare.
 
 • **Test Cases:** [Link allo Spreadsheet dei Test Cases](https://docs.google.com/spreadsheets/d/1OdiXouOZKA4-IRrfa8CWfM8-oEA7K-OH97G4SLoKAxE/edit?usp=sharing)
