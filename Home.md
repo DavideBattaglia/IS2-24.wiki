@@ -163,7 +163,7 @@ IS2-24
   Abbiamo migliorato la distribuzione del lavoro, aumentando l'efficienza anche al di fuori degli incontri.
 
 ## Sezione Finale
-• ** stack tecnologico utilizzato**
+• **Stack tecnologico utilizzato**
 > Jest per fare i test
 > MongoDB come database
 > Render per il deploy
