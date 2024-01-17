@@ -163,6 +163,7 @@ IS2-24
   Abbiamo migliorato la distribuzione del lavoro, aumentando l'efficienza anche al di fuori degli incontri.
 
 ## Sezione Finale
-• **Diagramma infrastrutturale del deploy finale, CI/CD, stack tecnologico utilizzato**
+• ** stack tecnologico utilizzato**
+
 • **Conclusioni**
 
