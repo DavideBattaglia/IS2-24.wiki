@@ -17,11 +17,11 @@ Applicazione per visualizzare un catalogo di scarpe
 - [Render](https://shoe-shop-is2.onrender.com/login)
 
 **Utente Comune:**
-- Email: "a"
+- User: "a"
 - Password: "a"
 
 **Utente Admin:**
-- Email: "admin"
+- User: "admin"
 - Password: "admin"
 
 
