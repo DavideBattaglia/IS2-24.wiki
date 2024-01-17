@@ -109,60 +109,59 @@ IS2-24
 `-- swagger.json            # Documentazione della API Swagger.
 
 
-# Strategia di Branching
-Useremo una strategia di branching basata sulle feature.
 
-# Product Backlog
-Il [link a Milestone #4](https://docs.google.com/document/d/1zN3aJ3pH1-AsvFPPDM3nm8CGf08IA-Q-AOO8XE1huo8/edit?usp=sharing) contiene il nostro product backlog.
+## Dettagli del Progetto
 
-# Definizione di "Done"
-- Il codice è revisionato/testato da un altro membro del team.
-- La documentazione è scritta e revisionata.
-- Il codice è adeguatamente commentato.
-- Le richieste delle user stories devono essere soddisfatte almeno in modo essenziale.
-- Il codice deve essere condiviso su GitHub.
+• **Strategia di Branching:** Useremo una strategia basata sulle feature.
 
-# Sprint #1
+• **Product Backlog:** [Link a Milestone #4](https://docs.google.com/document/d/1zN3aJ3pH1-AsvFPPDM3nm8CGf08IA-Q-AOO8XE1huo8/edit?usp=sharing)
 
-## Goal
-L'obiettivo del primo sprint è creare un'applicazione web che renda possibile la visualizzazione delle scarpe presenti nel database.
+• **Definizione di “Done”:**
+  - Il codice è revisionato/testato da un altro membro del team.
+  - La documentazione è scritta e revisionata.
+  - Il codice è adeguatamente commentato.
+  - Le richieste delle user stories devono essere soddisfatte almeno in modo essenziale.
+  - Il codice è condiviso su GitHub.
+## Sprint #1
 
-## Sprint Planning
-Sfruttare al meglio le due settimane prima di Natale per avere un'applicazione funzionante, anche se base, da poter mostrare al professore.
+• **Goal:**
+  L'obiettivo del primo sprint è creare un'applicazione web che renda possibile la visualizzazione delle scarpe presenti nel database.
 
-## [Test cases](https://docs.google.com/spreadsheets/d/1OdiXouOZKA4-IRrfa8CWfM8-oEA7K-OH97G4SLoKAxE/edit?usp=sharing)
-Inserire il link allo spreadsheet dei test cases per lo sprint.
+• **Sprint Planning:**
+  Sfruttare al meglio le due settimane prima di Natale per avere un'applicazione funzionante, anche se di base, da poter mostrare al professore.
 
-## Sprint Review
-Ci siamo trovati in difficoltà a dedicare il giusto tempo alla programmazione a causa degli impegni di Marco e Mohammad. Abbiamo deciso di organizzare più incontri del previsto per essere più produttivi.
+• **Test Cases:** [Link allo Spreadsheet dei Test Cases](https://docs.google.com/spreadsheets/d/1OdiXouOZKA4-IRrfa8CWfM8-oEA7K-OH97G4SLoKAxE/edit?usp=sharing)
 
-## Product Backlog Refinement
-Commentare gli aspetti rilevanti del meeting e le variazioni al product backlog.
+• **Sprint Review:**
+  Ci siamo trovati in difficoltà a dedicare il giusto tempo alla programmazione a causa degli impegni lavorativi di alcuni membri del team. Abbiamo deciso di aumentare il numero di incontri per essere più produttivi.
 
-## Sprint Retrospective
-Siamo partiti troppo positivi; per il prossimo sprint, ridimensioneremo le aspettative rendendole più realistiche alla luce della nostra disponibilità di tempo.
+• **Product Backlog Refinement:**
+  Aggiornamento del backlog in base agli sviluppi durante lo sprint.
 
-# Sprint #2
+• **Sprint Retrospective:**
+  Siamo partiti troppo positivi, quindi per il prossimo sprint ridimensioneremo le nostre aspettative rendendole più realistiche in base alla nostra disponibilità di tempo.
 
-## Goal
-- Creare un livello admin per l'utente con poteri maggiori.
-- Creare una pagina carrello.
-- Effettuare i test.
+## Sprint #2
 
-## Sprint Planning
-L'incontro con il professore sarà fondamentale per avere idee più chiare. Lo sprint inizia il 31/12 e termina il 15/01.
+• **Goal:**
+  - Creare un livello admin per l'utente con maggiori poteri rispetto all'utente base.
+  - Creare una pagina carrello.
+  - Eseguire i test.
 
-## [Test cases](https://docs.google.com/spreadsheets/d/1OdiXouOZKA4-IRrfa8CWfM8-oEA7K-OH97G4SLoKAxE/edit?usp=sharing)
-Inserire il link allo spreadsheet dei test cases per lo sprint.
+• **Sprint Planning:**
+  Fondamentale sarà l'incontro con il professore per avere idee più chiare.
 
-## Sprint Review
-Durante questo secondo sprint, siamo riusciti a organizzarci meglio distribuendo il carico di lavoro anche al di fuori dei meeting.
+• **Test Cases:** [Link allo Spreadsheet dei Test Cases](https://docs.google.com/spreadsheets/d/1OdiXouOZKA4-IRrfa8CWfM8-oEA7K-OH97G4SLoKAxE/edit?usp=sharing)
 
-## Product Backlog Refinement
-Commentare gli aspetti rilevanti del meeting e le variazioni al product backlog.
+• **Sprint Review:**
+  Durante questo secondo sprint ci siamo organizzati meglio distribuendo il carico di lavoro anche al di fuori degli incontri.
 
-## Sprint Retrospective
-Durante la retrospettiva dello sprint, commentare le conclusioni del meeting, cosa ha funzionato, cosa no, l'adozione di pratiche "agile", dinamiche di gruppo, spunti per il prossimo sprint, ecc.
+• **Product Backlog Refinement:**
+  Aggiornamento del backlog in base agli sviluppi durante lo sprint.
 
-# Sezione Finale
-*(Aggiungere dettagli sulla conclusione del progetto, riflessioni finali, eventuali miglioramenti futuri, ecc.)*
+• **Sprint Retrospective:**
+  Abbiamo migliorato la distribuzione del lavoro, aumentando l'efficienza anche al di fuori degli incontri.
+
+## Sezione Finale
+  [La tua sezione finale qui]
+
