@@ -108,7 +108,7 @@ IS2-24
 |-- readme.md               # Questa pagina.
 `-- swagger.json            # Documentazione della API Swagger.
 
-
+``````
 
 ## Dettagli del Progetto
 
