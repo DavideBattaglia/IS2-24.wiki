@@ -1,30 +1,28 @@
-Welcome to the IS2-24 wiki!
+# IS2-24
 
-**Sezione Introduttiva**
-• Membri del Team:
+## Welcome to the IS2-24 Wiki!
 
-[Mohammad Doghri](https://github.com/MohammadDoghri) 209221
+### Sezione Introduttiva
 
-[Davide Battaglia](https://github.com/DavideBattaglia) 209563
+**Membri del Team:**
+- [Mohammad Doghri](https://github.com/MohammadDoghri) 209221
+- [Davide Battaglia](https://github.com/DavideBattaglia) 209563
+- [Marco Bertolini](https://github.com/MarcoBertolini1998) 201543
 
-[Marco Bertolini](https://github.com/MarcoBertolini1998) 201543
+**Project Idea:** 
+Applicazione per visualizzare un catalogo di scarpe
 
-• Project idea: applicazione per visualizzare un catalogo di scarpe
+**Links:**
+- [Api docs](https://shoe-shop-is2.onrender.com/api-docs)
+- [Render](https://shoe-shop-is2.onrender.com/login)
 
-Links:
+**Utente Comune:**
+- Email: "a"
+- Password: "a"
 
-• ([Api docs](https://shoe-shop-is2.onrender.com/api-docs))
-
-• ([Render](https://shoe-shop-is2.onrender.com/login))
-
-> UTENTE COMUNE
-> > email: "a"
-> > password: "a"
-
-> UTENTE ADMIN
-> > email: "admin"
-> > password: "admin"
-
+**Utente Admin:**
+- Email: "admin"
+- Password: "admin"
 
 
 ## Struttura del Progetto
